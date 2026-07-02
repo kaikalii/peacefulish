@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "description": "Mostly peaceful Minecraft",
+        "pack_format": 101,
+        "supported_formats": [94, 101],
+        "min_format": 94,
+        "max_format": 101
+    }
+}
